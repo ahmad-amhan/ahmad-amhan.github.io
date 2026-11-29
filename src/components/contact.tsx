@@ -26,8 +26,8 @@ export function Contact() {
               Have a product to ship? <Hl>Let&apos;s talk.</Hl>
             </h2>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-muted">
-              The fastest way to reach me is email or WhatsApp. I&apos;m based in {contact.location} and work in Arabic
-              and English.
+              The fastest way to reach me is email or WhatsApp. I&apos;m {profile.nationality.label}, based in{" "}
+              {contact.location}, and work in Arabic and English.
             </p>
 
             <a

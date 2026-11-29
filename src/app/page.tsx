@@ -18,6 +18,7 @@ export default function Home() {
     email: `mailto:${profile.email}`,
     ...(site.url ? { url: site.url } : {}),
     address: { "@type": "PostalAddress", addressLocality: "Cairo", addressCountry: "EG" },
+    nationality: { "@type": "Country", name: profile.nationality.country },
     worksFor: { "@type": "Organization", name: experience[0].company },
     alumniOf: { "@type": "CollegeOrUniversity", name: education.school },
     knowsLanguage: profile.languages,

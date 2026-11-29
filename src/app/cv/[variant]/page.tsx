@@ -46,6 +46,8 @@ export default async function CvPage({ params }: { params: Promise<{ variant: st
           <p className="cv-contact">
             {contact.location}
             {" | "}
+            Nationality: {profile.nationality.label}
+            {" | "}
             <a href={`mailto:${profile.email}`}>{profile.email}</a>
             {contact.phone && (
               <>

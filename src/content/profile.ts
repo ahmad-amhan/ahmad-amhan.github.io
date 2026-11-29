@@ -96,6 +96,8 @@ export const profile = {
     whatsapp: "201060185682",
   } satisfies Contact,
   workingWith: "Remote with teams in Canada and the Middle East",
+  /** Shown on the CV header and the site. `country` is for the structured data only. */
+  nationality: { label: "Syrian", country: "Syria" },
   languages: ["Arabic", "English"],
 };
 

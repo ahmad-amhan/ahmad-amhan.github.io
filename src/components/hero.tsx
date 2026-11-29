@@ -22,7 +22,7 @@ export function Hero() {
         <Reveal>
           <p className="inline-flex flex-wrap items-center gap-x-3 gap-y-1 rounded-full border border-line bg-surface/70 py-1.5 pl-3 pr-4 text-[13px] text-ink-2 backdrop-blur">
             <span className="pulse-dot size-2 rounded-full bg-accent" />
-            {contact.location}
+            {profile.nationality.label}, based in {contact.location}
             <span className="hidden text-muted sm:inline">· {profile.workingWith}</span>
           </p>
         </Reveal>
